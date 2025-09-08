@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+
+.author-info {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 16px;
+    color: rgb(55, 65, 81);
+}
+
+.author-info a {
+    text-decoration: none;
+}
+
+.FAQ {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    margin: 50px 0;
+    background-color: #FFFFFF;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.title-bottom {
+    text-align: center;
+    margin: 10px 0px;
+}
+
+.hr {
+    margin-top: 50px;
+}
+
+.questions {
+    /* background-color: #fdfeff; */
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 10px 0px;
+}
+
+div>p {
+    margin: 10px 0px;
+}
+
+ol,
+ul {
+    margin: 24px 0px;
+    line-height: 36px;
+    margin-left: 36px;
+}
+
+
+.second-question {
+    margin-top: 36px;
+}
+
+.blueWords {
+    color: #4E80EE;
+}
+
+.boldWords {
+    color: #030616;
+    font-weight: 700;
+}
+
+@media screen and (max-width: 1024px) {
+    .FAQ {
+        margin: 0px 48px;
+    }
+}
